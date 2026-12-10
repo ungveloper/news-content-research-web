@@ -2,13 +2,13 @@
   "repository": "epoko77-ai/im-not-ai",
   "ref": "main",
   "current": {
-    "version": "2.5.3",
-    "skillBlobSha": "486e9626bef76fabcb9c11690c78d149868185d4",
+    "version": "2.5.4",
+    "skillBlobSha": "a7cf6c1ba4afdf37016d711e30f9dc7d50893087",
     "quickRulesBlobSha": "6158bf3903a928cc52df8d3f1e038bed783f0a5a"
   },
   "previous": {
-    "version": "2.4.8",
-    "skillBlobSha": "271c7a1855327b6f8d459c152b9aafb87d120526",
-    "quickRulesBlobSha": "b164e82bbb9430d8bc556f68c95297bcd33b2cf6"
+    "version": "2.5.3",
+    "skillBlobSha": "486e9626bef76fabcb9c11690c78d149868185d4",
+    "quickRulesBlobSha": "6158bf3903a928cc52df8d3f1e038bed783f0a5a"
   }
 }
